@@ -14,6 +14,8 @@ The detailed information on 822 siderophore records and 649 unique siderophores 
 
 **Table S2**. Detailed information on 649 siderophores with unique structures.
 
+There also are other useful information in the supplementary material, please read the supplementary text.
+
 **Notice**: The link will be updated after formal publication.
 
 ## Citation
