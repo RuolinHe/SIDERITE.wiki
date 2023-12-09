@@ -72,7 +72,7 @@ Each siderophore is assigned a unique class id x.y.z, where z stands for the z-t
 
 "Siderophore name" has been described in [Fast Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search).
 
-Other conditions have been described in Supported Properties of Indexing Interface.
+Other conditions have been described in [Supported Properties](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#supported-properties) of Indexing Interface.
 
 Multiple conditions could be combined by the "+Add Condition" button.
 
