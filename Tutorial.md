@@ -48,7 +48,7 @@ The supported properties are as follows.
 ![Indexing_Interface_Usage](https://github.com/RuolinHe/SIDERITE/assets/76482251/96c96821-6a84-455c-8e2a-cb71333fe6c8)
 
 # Search
-
+SIDERITE supports Fast Search, Advanced Search and Similarity Search.
 ## Fast Search
 ## Advanced Search
 ## Similarity Search
