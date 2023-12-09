@@ -10,7 +10,7 @@ You can change the color label of siderophores with a specific property by the l
 
 Enjoy it!
 
-The supported properties are as follows.
+### Supported Properties
 
 | Properties  | Description  | Possible value or value type |
 | :----: | :----: | :----: |
@@ -48,9 +48,34 @@ The supported properties are as follows.
 ![Indexing_Interface_Usage](https://github.com/RuolinHe/SIDERITE/assets/76482251/96c96821-6a84-455c-8e2a-cb71333fe6c8)
 
 # Search
-SIDERITE supports Fast Search, Advanced Search and Similarity Search.
+SIDERITE supports [Fast Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search), [Advanced Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#advanced-search) and [Similarity Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#similarity-search).
+
 ## Fast Search
+SIDERITE offers fast fuzzy search functionality based on partial siderophore names. It could be any of the possible names for the siderophores with many names.
+
+Example: Madurastatin C1 or MBJ-0034 both target to SID00582
+
+![Example1](https://github.com/RuolinHe/SIDERITE/assets/76482251/ba107281-faf3-4c2e-9ef0-aa955b253c6e)
+
+And you also needn't type complete siderophore name.
+
+![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/b2df2289-17a2-4286-9c58-5a35d46c1540)
+
+
 ## Advanced Search
+The advanced search feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, microorganism, source (kingdom), source (phylum), and class.
+
+"Siderophore ID" is a unique ID starting with "SID" such as SID00001.
+
+"Class" is the clustering class of siderophore. Read the [original paper](https://www.biorxiv.org/content/10.1101/2023.08.31.555687.abstract) for the precise definition of class. In general, similar siderophores will be in the same class.
+Each siderophore is assigned a unique class id x.y.z, where z stands for the z-th record within the group. For example, enterobactin has the id 1.22.2. In this ID, “1” means the 1st large cluster. “22” means the 22nd group within the 1st large cluster. “2” means the 2nd record in the 1.22 cluster.
+
+"Siderophore name" has been described in [Fast Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search).
+
+Other conditions have been described in Supported Properties of Indexing Interface.
+
+Multiple conditions could be combined by the "+Add Condition" button.
+
 ## Similarity Search
 
 # Figure 4 in the original paper
