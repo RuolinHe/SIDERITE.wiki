@@ -1,5 +1,5 @@
 # Indexing Interface
-The indexing interface of the SIDERITE database guides users quickly to find the desired siderophore, which is visualized siderophore molecules by [TMAP](https://tmap.gdb.tools/index.html).
+The [indexing interface](http://siderite.bdainformatics.org/sidertmap) of the SIDERITE database guides users quickly to find the desired siderophore, which is visualized siderophore molecules by [TMAP](https://tmap.gdb.tools/index.html).
 
 The source code of indexing interface construction:
 
@@ -51,7 +51,7 @@ Enjoy it!
 SIDERITE supports [Fast Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search), [Advanced Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#advanced-search) and [Similarity Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#similarity-search).
 
 ## Fast Search
-SIDERITE offers fast fuzzy search functionality based on partial siderophore names. It could be any of the possible names for the siderophores with many names.
+SIDERITE offers [fast fuzzy search](http://siderite.bdainformatics.org/database) functionality based on partial siderophore names. It could be any of the possible names for the siderophores with many names.
 
 Example: Madurastatin C1 or MBJ-0034 both target to SID00582
 
@@ -63,7 +63,9 @@ And you also needn't type complete siderophore name.
 
 
 ## Advanced Search
-The advanced search feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, microorganism, source (kingdom), source (phylum), and class.
+The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, microorganism, source (kingdom), source (phylum), and class.
+
+![Example3](https://github.com/RuolinHe/SIDERITE/assets/76482251/72bd1ff0-e7fd-4e1c-8ee6-eb9438954a37)
 
 "Siderophore ID" is a unique ID starting with "SID" such as SID00001.
 
@@ -76,22 +78,35 @@ Other conditions have been described in [Supported Properties](https://github.co
 
 Multiple conditions could be combined by the "+Add Condition" button.
 
+###  Supported Logical Operations
+| Logical Operations | Description |
+| :----: | :----: |
+| = | Equal |
+| <> | Unequal |
+| > | Greater than |
+| >= | Not less than (greater than or equal) |
+| < | Less than |
+| <= | Not greater than (less than or equal) |
+| LIKE (%) | Fuzzy matching |
+| NOT LIKE | Non-fuzzy (exact) matching |
+| IN | Included |
+| NOT IN | Not included |
+| FIND IN SET | Search in the input list |
+
+**Notice**: You must click "Search" button to start searching. "Enter" doesn't work.
+
 ## Similarity Search
+[Similarity search](http://siderite.bdainformatics.org/similaritysearch) is another important way to access the siderophore resource in the SIDERITE, which helps users to find similar siderophores in the SIDERITE with the desired molecule. And it also can be used to determine whether it has potential iron-binding activity.
 
-# Figure 4 in the original paper
-![SIDERITE_usage](https://github.com/RuolinHe/SIDERITE/assets/76482251/d4a70e87-5cf4-4d90-bd62-9dcd021d3b5a)
-**Figure 4. The SIDERITE database**
+![Example4](https://github.com/RuolinHe/SIDERITE/assets/76482251/e23dc1d8-b727-45f8-a9d3-9cb7d6ff1fb2)
 
-**A**. Workflow of SIDERITE database usage.
+![Example5](https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5)
 
-**B**. Accessing siderophores by the indexing interface by the following steps: 1. Choose a type of siderophore legend. 2. Click the interested siderophore. 3. Jump to the siderophore page by the interactive siderophore ID in the information card.
+Users can type the SMILES of molecule or draw in the SMILES editor. If this molecule has potential iron-binding activity predicted by our method based on ligand search and doesn't exist in the SIDERITE database, it will be reported as new in the result. Users can choose to upload this molecule to the SIDERITE database. Furthermore, the result will return similar siderophores with the query molecule in the SIDERITE.
 
-**C**. Fast fuzzy siderophore search.
+The similarity search supports Tanimoto, Dice and Tversky similarity and the user can set a cut-off threshold to filter the result with low similarity.
 
-**D**. Advanced siderophore search by precise conditions.
 
-**E**. Chemical similarity search, where users can type the SMILES string or draw in the SMILES editor.
 
-**F**. The individual page with detailed information on each siderophore structure.
 
 
