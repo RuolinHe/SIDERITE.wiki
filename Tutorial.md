@@ -106,7 +106,7 @@ Users can type the SMILES of molecule or draw in the SMILES editor. If this mole
 
 The similarity search supports Tanimoto, Dice and Tversky similarity and the user can set a cut-off threshold to filter the result with low similarity.
 
-
+**Notice**:SIDERITE database won't record the molecule entered by user unless the user choose to upload it into database. After manual review, new molecule will be included in the SIDERITE and contributors will be recorded.
 
 
 
