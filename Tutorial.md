@@ -59,8 +59,7 @@ Example: Madurastatin C1 or MBJ-0034 both target to SID00582
 
 And you also needn't type complete siderophore name.
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70" alt="Example2" width="867" height="300">
-![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70)
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70" alt="Example2" width="813" height="333">
 
 
 ## Advanced Search
@@ -100,9 +99,9 @@ Multiple conditions could be combined by the "+Add Condition" button.
 ## Similarity Search
 [Similarity search](http://siderite.bdainformatics.org/similaritysearch) is another important way to access the siderophore resource in the SIDERITE, which helps users to find similar siderophores in the SIDERITE with the desired molecule. And it also can be used to determine whether it has potential iron-binding activity.
 
-![Example4](https://github.com/RuolinHe/SIDERITE/assets/76482251/e23dc1d8-b727-45f8-a9d3-9cb7d6ff1fb2)
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/e23dc1d8-b727-45f8-a9d3-9cb7d6ff1fb2" alt="Example4" width="600" height="402">
 
-![Example5](https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5)
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5" alt="Example5" width="1050" height="533">
 
 Users can type the SMILES of molecule or draw in the SMILES editor. If this molecule has potential iron-binding activity predicted by our method based on ligand search and doesn't exist in the SIDERITE database, it will be reported as new in the result. Users can choose to upload this molecule to the SIDERITE database. Furthermore, the result will return similar siderophores with the query molecule in the SIDERITE.
 
