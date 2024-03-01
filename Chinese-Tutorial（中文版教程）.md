@@ -43,7 +43,7 @@ SIDERITE数据库的[索引界面](http://siderite.bdainformatics.org/sidertmap)
 
 **索引界面使用的例子：**
 
-![Indexing_Interface_Usage](https://github.com/RuolinHe/SIDERITE/assets/76482251/96c96821-6a84-455c-8e2a-cb71333fe6c8)
+![Indexing_Interface_Usage1](https://github.com/RuolinHe/SIDERITE/assets/76482251/28a70b7e-26ea-4d95-843e-60af7f3a68c7)
 
 # 搜索
 SIDERITE支持[快速搜索](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search)， [高级搜索](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#advanced-search) 和 [相似度搜索](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#similarity-search).
@@ -53,17 +53,19 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 
 例子: Madurastatin C1或MBJ-0034都指向SID00582
 
-![Example1](https://github.com/RuolinHe/SIDERITE/assets/76482251/ba107281-faf3-4c2e-9ef0-aa955b253c6e)
+![Example1](https://github.com/RuolinHe/SIDERITE/assets/76482251/4b57e2db-35f6-476b-88c1-ad5dbc644faa)
+
 
 不用输入完整的铁载体名字。
 
-![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/b2df2289-17a2-4286-9c58-5a35d46c1540)
+![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70)
+
 
 
 ## 高级搜索
 [高级搜索](http://siderite.bdainformatics.org/database)可以使用多种条件进行筛选。允许的条件包括铁载体ID(siderophore ID), 铁载体名字(siderophore name), 铁载体配体(siderophore ligand), 生物合成类型(biosynthetic type), 单体名字(monomer name), 单体数量(number of monomers), 单体覆盖率(monomer coverage), 理论齿数(theoretical denticity), 分子量(molecular weight), 物种(species), 界水平的生产者来源(source (kingdom)), 门水平的生产者来源(source (phylum)), and 铁载体分类(class).
 
-![Example3](https://github.com/RuolinHe/SIDERITE/assets/76482251/72bd1ff0-e7fd-4e1c-8ee6-eb9438954a37)
+![Example31](https://github.com/RuolinHe/SIDERITE/assets/76482251/dceb37fb-c627-4ef3-9396-eb9bcf95be8c)
 
 铁载体ID(siderophore ID)是以"SID"开头的唯一ID，例如SID00001.
 
@@ -97,9 +99,9 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 ## 相似度搜索
 [相似度搜索](http://siderite.bdainformatics.org/similaritysearch) 是另一个重要的访问SIDERITE数据库中铁载体资源的方法。它用于帮助用户找到在SIDERITE数据库中与用户期望的分子相似的分子。并且它也可以用于判断输入的分子是否具有螯合铁潜力。
 
-![Example4](https://github.com/RuolinHe/SIDERITE/assets/76482251/e23dc1d8-b727-45f8-a9d3-9cb7d6ff1fb2)
+![Example41](https://github.com/RuolinHe/SIDERITE/assets/76482251/f3d2838d-3fd8-46d8-bc0a-e17a7b5fc1a0)
 
-![Example5](https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5)
+![Example51](https://github.com/RuolinHe/SIDERITE/assets/76482251/ba047493-7c6e-4b54-9f10-f996ac79a949)
 
 用户可以键入分子的SMILES或者在SMILES编辑器中画出分子的结构。如果这个分子被我们基于功能基团搜索的方法预测具有潜在的螯合铁能力并且不存在SIDERITE数据库当中，这个分子将会被报告成新的。用户可以选择上传这个分子到SIDERITE数据库。另外结果也会返回与输入分子相似的SIDERITE中的铁载体分子。
 
