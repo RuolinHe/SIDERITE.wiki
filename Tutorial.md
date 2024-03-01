@@ -63,7 +63,7 @@ And you also needn't type complete siderophore name.
 
 
 ## Advanced Search
-The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, microorganism, source (kingdom), source (phylum), and class.
+The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, species, source (kingdom), source (phylum), and class.
 
 ![Example3](https://github.com/RuolinHe/SIDERITE/assets/76482251/72bd1ff0-e7fd-4e1c-8ee6-eb9438954a37)
 
