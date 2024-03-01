@@ -55,17 +55,18 @@ SIDERITE offers [fast fuzzy search](http://siderite.bdainformatics.org/database)
 
 Example: Madurastatin C1 or MBJ-0034 both target to SID00582
 
-![Example1](https://github.com/RuolinHe/SIDERITE/assets/76482251/ba107281-faf3-4c2e-9ef0-aa955b253c6e)
+![Example1](https://github.com/RuolinHe/SIDERITE/assets/76482251/4b57e2db-35f6-476b-88c1-ad5dbc644faa)
 
 And you also needn't type complete siderophore name.
 
-![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/b2df2289-17a2-4286-9c58-5a35d46c1540)
+![Example2](https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70)
 
 
 ## Advanced Search
 The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, species, source (kingdom), source (phylum), and class.
 
-![Example3](https://github.com/RuolinHe/SIDERITE/assets/76482251/72bd1ff0-e7fd-4e1c-8ee6-eb9438954a37)
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/d1f614a9-c327-41f7-98c3-ca4c33e9953e" alt="Description" width="867" height="300">
+
 
 "Siderophore ID" is a unique ID starting with "SID" such as SID00001.
 
