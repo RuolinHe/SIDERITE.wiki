@@ -1,7 +1,7 @@
 # Indexing Interface
 The [indexing interface](http://siderite.bdainformatics.org/sidertmap) of the SIDERITE database guides users quickly to find the desired siderophore, which is visualized siderophore molecules by [TMAP](https://tmap.gdb.tools/index.html).
 
-The source code of indexing interface construction:
+The source code of indexing interface construction: https://github.com/RuolinHe/SIDERITE/tree/main/TAMP/SIDERITE
 
 ## Usage
 Hover over and click the nodes to explore the chemical space of siderophores.
