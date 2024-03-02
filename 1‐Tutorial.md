@@ -1,3 +1,14 @@
+# Individual Page
+Each siderophore has an individual page including detailed information.
+
+The link of page is related to SIDERITE ID.
+
+For example, the link to Piscibactin (SID00095) is ```http://siderite.bdainformatics.org/database?conditions=%5B%5D&query=&sid=SID00095```.
+
+The SIDERITE ID can be found in [download](https://github.com/RuolinHe/SIDERITE/wiki#download).
+
+See below for an explanation of the detailed information content.
+
 # Indexing Interface
 The [indexing interface](http://siderite.bdainformatics.org/sidertmap) of the SIDERITE database guides users quickly to find the desired siderophore, which is visualized siderophore molecules by [TMAP](https://tmap.gdb.tools/index.html).
 
