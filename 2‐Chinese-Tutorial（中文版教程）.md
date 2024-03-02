@@ -1,3 +1,12 @@
+# 单个页面
+每个铁载体有一个单独的页面包含了详细的信息。
+
+单独页面的网址是与SIDERITE ID相关的。
+
+例如对于Piscibactin (SID00095)，它的网址是```http://siderite.bdainformatics.org/database?conditions=%5B%5D&query=&sid=SID00095```。
+
+对于详细信息内容的解释见下文。
+
 # 索引界面
 SIDERITE数据库的[索引界面](http://siderite.bdainformatics.org/sidertmap)可以快速引导使用者找到期望的铁载体。这是用[TMAP](https://tmap.gdb.tools/index.html)实现的铁载体分子可视化。
 
