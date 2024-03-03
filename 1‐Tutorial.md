@@ -66,18 +66,16 @@ SIDERITE offers [fast fuzzy search](http://siderite.bdainformatics.org/database)
 
 Example: Madurastatin C1 or MBJ-0034 both target to SID00582
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/4b57e2db-35f6-476b-88c1-ad5dbc644faa" alt="Example1" width="813" height="600">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/6a2c7201-ef58-4d2a-8fdd-1bc2891f1069" alt="Example1" width="814" height="800">
 
 And you also needn't type complete siderophore name.
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70" alt="Example2" width="813" height="333">
-
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/80c6565b-baf5-4291-99ce-8a8228d1dce2" alt="Example2" width="814" height="554">
 
 ## Advanced Search
 The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, functional group, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, species, source (kingdom), source (phylum), and class.
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/d1f614a9-c327-41f7-98c3-ca4c33e9953e" alt="Example3" width="867" height="300">
-
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/6a785ad4-d272-4f24-bbe8-13601ea2e13a" alt="Example3" width="867" height="357.4">
 
 "Siderophore ID" is a unique ID starting with "SID" such as SID00001.
 
@@ -110,9 +108,9 @@ Multiple conditions could be combined by the "+Add Condition" button.
 ## Similarity Search
 [Similarity search](http://siderite.bdainformatics.org/similaritysearch) is another important way to access the siderophore resource in the SIDERITE, which helps users to find similar siderophores in the SIDERITE with the desired molecule. And it also can be used to determine whether it has potential iron-binding activity.
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/e23dc1d8-b727-45f8-a9d3-9cb7d6ff1fb2" alt="Example4" width="600" height="402">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/bc778fd5-8d1d-45ba-a804-e128ce5dd834" alt="Example4" width="600" height="404.7">
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5" alt="Example5" width="1080" height="533">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/ab193e13-329b-4ed6-8d30-68b0fee4248b" alt="Example5" width="1080" height="514.7">
 
 Users can type the SMILES of molecule or draw in the SMILES editor. If this molecule has potential iron-binding activity predicted by our method based on functional group search and doesn't exist in the SIDERITE database, it will be reported as new in the result. Users can choose to upload this molecule to the SIDERITE database. Furthermore, the result will return similar siderophores with the query molecule in the SIDERITE.
 
