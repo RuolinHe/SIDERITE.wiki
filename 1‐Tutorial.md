@@ -74,7 +74,7 @@ And you also needn't type complete siderophore name.
 
 
 ## Advanced Search
-The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, siderophore ligand, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, species, source (kingdom), source (phylum), and class.
+The [advanced search](http://siderite.bdainformatics.org/database) feature includes various conditions, including siderophore ID, siderophore name, functional group, biosynthetic type, monomer name, number of monomers, monomer coverage, theoretical denticity, molecular weight, species, source (kingdom), source (phylum), and class.
 
 <img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/d1f614a9-c327-41f7-98c3-ca4c33e9953e" alt="Example3" width="867" height="300">
 
@@ -114,7 +114,7 @@ Multiple conditions could be combined by the "+Add Condition" button.
 
 <img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/eeb0397d-cf5b-4c58-a8f2-37036e719bb5" alt="Example5" width="1080" height="533">
 
-Users can type the SMILES of molecule or draw in the SMILES editor. If this molecule has potential iron-binding activity predicted by our method based on ligand search and doesn't exist in the SIDERITE database, it will be reported as new in the result. Users can choose to upload this molecule to the SIDERITE database. Furthermore, the result will return similar siderophores with the query molecule in the SIDERITE.
+Users can type the SMILES of molecule or draw in the SMILES editor. If this molecule has potential iron-binding activity predicted by our method based on functional group search and doesn't exist in the SIDERITE database, it will be reported as new in the result. Users can choose to upload this molecule to the SIDERITE database. Furthermore, the result will return similar siderophores with the query molecule in the SIDERITE.
 
 The similarity search supports Tanimoto, Dice and Tversky similarity and the user can set a cut-off threshold to filter the result with low similarity.
 
