@@ -70,7 +70,7 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 
 
 ## 高级搜索
-[高级搜索](http://siderite.bdainformatics.org/database)可以使用多种条件进行筛选。允许的条件包括铁载体ID(siderophore ID), 铁载体名字(siderophore name), 铁载体配体(siderophore ligand), 生物合成类型(biosynthetic type), 单体名字(monomer name), 单体数量(number of monomers), 单体覆盖率(monomer coverage), 理论齿数(theoretical denticity), 分子量(molecular weight), 物种(species), 界水平的生产者来源(source (kingdom)), 门水平的生产者来源(source (phylum)), and 铁载体分类(class).
+[高级搜索](http://siderite.bdainformatics.org/database)可以使用多种条件进行筛选。允许的条件包括铁载体ID(siderophore ID), 铁载体名字(siderophore name), 铁载体配体/功能基团(function group), 生物合成类型(biosynthetic type), 单体名字(monomer name), 单体数量(number of monomers), 单体覆盖率(monomer coverage), 理论齿数(theoretical denticity), 分子量(molecular weight), 物种(species), 界水平的生产者来源(source (kingdom)), 门水平的生产者来源(source (phylum)), and 铁载体分类(class).
 
 <img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/dceb37fb-c627-4ef3-9396-eb9bcf95be8c" alt="Example31" width="867" height="300">
 
