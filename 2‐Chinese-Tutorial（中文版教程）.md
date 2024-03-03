@@ -108,7 +108,7 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 
 <img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/f3d2838d-3fd8-46d8-bc0a-e17a7b5fc1a0" alt="Example41" width="600" height="402">
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/ba047493-7c6e-4b54-9f10-f996ac79a949" alt="Example51" width="1050" height="533">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/ba047493-7c6e-4b54-9f10-f996ac79a949" alt="Example51" width="1070" height="533">
 
 用户可以键入分子的SMILES或者在SMILES编辑器中画出分子的结构。如果这个分子被我们基于功能基团搜索的方法预测具有潜在的螯合铁能力并且不存在SIDERITE数据库当中，这个分子将会被报告成新的。用户可以选择上传这个分子到SIDERITE数据库。另外结果也会返回与输入分子相似的SIDERITE中的铁载体分子。
 
