@@ -62,17 +62,16 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 
 例子: Madurastatin C1或MBJ-0034都指向SID00582
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/4b57e2db-35f6-476b-88c1-ad5dbc644faa" alt="Example1" width="813" height="600">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/6a2c7201-ef58-4d2a-8fdd-1bc2891f1069" alt="Example1" width="814" height="800">
 
 不用输入完整的铁载体名字。
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/fe8f9628-f34a-4fb6-b53c-14dc565b8d70" alt="Example2" width="813" height="333">
-
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/80c6565b-baf5-4291-99ce-8a8228d1dce2" alt="Example2" width="814" height="554">
 
 ## 高级搜索
 [高级搜索](http://siderite.bdainformatics.org/database)可以使用多种条件进行筛选。允许的条件包括铁载体ID(siderophore ID), 铁载体名字(siderophore name), 铁载体配体/功能基团(function group), 生物合成类型(biosynthetic type), 单体名字(monomer name), 单体数量(number of monomers), 单体覆盖率(monomer coverage), 理论齿数(theoretical denticity), 分子量(molecular weight), 物种(species), 界水平的生产者来源(source (kingdom)), 门水平的生产者来源(source (phylum)), and 铁载体分类(class).
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/dceb37fb-c627-4ef3-9396-eb9bcf95be8c" alt="Example31" width="867" height="300">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/ae9d1cca-c8d4-4cbe-83b7-cbc16160ed8a" alt="Example31" width="867" height="360.7">
 
 铁载体ID(siderophore ID)是以"SID"开头的唯一ID，例如SID00001.
 
@@ -106,9 +105,9 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 ## 相似度搜索
 [相似度搜索](http://siderite.bdainformatics.org/similaritysearch) 是另一个重要的访问SIDERITE数据库中铁载体资源的方法。它用于帮助用户找到在SIDERITE数据库中与用户期望的分子相似的分子。并且它也可以用于判断输入的分子是否具有螯合铁潜力。
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/f3d2838d-3fd8-46d8-bc0a-e17a7b5fc1a0" alt="Example41" width="600" height="402">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/f4bee4f9-50e4-4a76-9807-8428eb45215b" alt="Example41" width="600" height="406.9">
 
-<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/ba047493-7c6e-4b54-9f10-f996ac79a949" alt="Example51" width="1070" height="533">
+<img src="https://github.com/RuolinHe/SIDERITE/assets/76482251/45b3bfce-cedc-4e60-93b0-5b5aca32db83" alt="Example51" width="859.4" height="533">
 
 用户可以键入分子的SMILES或者在SMILES编辑器中画出分子的结构。如果这个分子被我们基于功能基团搜索的方法预测具有潜在的螯合铁能力并且不存在SIDERITE数据库当中，这个分子将会被报告成新的。用户可以选择上传这个分子到SIDERITE数据库。另外结果也会返回与输入分子相似的SIDERITE中的铁载体分子。
 
