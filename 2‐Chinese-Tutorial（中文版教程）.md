@@ -17,6 +17,8 @@ SIDERITE数据库的[索引界面](http://siderite.bdainformatics.org/sidertmap)
 
 你可以通过选定右下角的图例中特定的性质来改变铁载体的颜色标签。
 
+可以用“ctrl”+鼠标滚轮来调整树的大小。
+
 ### 支持的性质
 
 | 性质  | 描述  | 可能的值或值的类型 |
