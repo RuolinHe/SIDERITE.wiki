@@ -19,6 +19,8 @@ Hover over and click the nodes to explore the chemical space of siderophores.
 
 You can change the color label of siderophores with a specific property by the legend region on the bottom right.
 
+Use "ctrl" + scroll wheel on the mouse to adjust the size of tree.
+
 Enjoy it!
 
 ### Supported Properties
