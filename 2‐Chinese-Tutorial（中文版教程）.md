@@ -1,6 +1,8 @@
 # 教学视频
 [![Tutorial video](https://img.youtube.com/vi/CyKJDBXJxGE/0.jpg)](https://www.youtube.com/watch?v=CyKJDBXJxGE)
 
+备用网址: https://cqb.pku.edu.cn/zyli/info/1017/1176.htm
+
 # 单个页面
 每个铁载体有一个单独的页面包含了详细的信息。
 
