@@ -1,6 +1,8 @@
 # Tutorial video
 [![Tutorial video](https://img.youtube.com/vi/q0EoiRi1zVE/0.jpg)](https://www.youtube.com/watch?v=q0EoiRi1zVE)
 
+Alternate URL: https://cqb.pku.edu.cn/zyli/info/1017/1176.htm
+
 # Individual Page
 Each siderophore has an individual page including detailed information.
 
