@@ -22,6 +22,7 @@ The detailed information on 872 siderophore records and 649 unique siderophores 
 There also are other useful information in the supplementary material, please read the supplementary text.
 
 **Notice**: The link will be updated after formal publication.
+![1710490590471](https://github.com/RuolinHe/SIDERITE/assets/76482251/c0024a94-c2d9-42d9-9d45-3e0b61d9f82f)
 
 ## Citation
 If you find SIDERITE useful, please [cite us](https://www.biorxiv.org/content/10.1101/2023.08.31.555687.abstract).
