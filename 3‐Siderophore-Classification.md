@@ -28,7 +28,8 @@ You can the script for this figure in [here](https://github.com/RuolinHe/SIDERIT
 
 You can the script for this figure in [here](https://github.com/RuolinHe/SIDERITE/tree/main/TAMP/SIDERITE).
 
-### Within each cluster, there are common features of functional groups or biosynthetic types.
+### Features of 4 large clusters
+Within each cluster, there are common features of functional groups or biosynthetic types.
 
 `Cluster 1` (201, 30.97%) includes siderophores with phenyl ring structures in the functional groups such as catecholate, phenolate, hydroxyphenyloxazoline, and hydroxyphenylthiazoline. Siderophores in the `cluster 1` are synthesized by both NRPS and NIS.
 
