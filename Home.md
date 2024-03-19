@@ -10,6 +10,11 @@ You also can [download](https://github.com/RuolinHe/SIDERITE/wiki/Introduction#d
 ## Report bug or question
 You can report bug or ask question about SIDERITE in the [issues](https://github.com/RuolinHe/SIDERITE/issues).
 
+## Contribution
+If you find siderophores not reported in our database, please use this [template](https://github.com/RuolinHe/SIDERITE/blob/main/SIDERITE_contribution_template.xlsx) and email to me: herl@stu.pku.edu.cn
+
+We will record contributor's name in these siderophores pages.
+
 ## Download
 **Notice: The first version of SIDERITE data can be downloaded as the supplementary material. The updated databased will can be downloaded directly in the database website, and download page is in progress.**
 
