@@ -86,7 +86,7 @@ The [advanced search](http://siderite.bdainformatics.org/database) feature inclu
 
 "Siderophore ID" is a unique ID starting with "SID" such as SID00001.
 
-"Class" is the clustering class of siderophore. Read the [original paper](https://www.biorxiv.org/content/10.1101/2023.08.31.555687.abstract) for the precise definition of class. In general, similar siderophores will be in the same class.
+"Class" is the clustering class of siderophore. Read the [original paper](https://doi.org/10.1002/imt2.192) for the precise definition of class. In general, similar siderophores will be in the same class.
 Each siderophore is assigned a unique class id x.y.z, where z stands for the z-th record within the group. For example, enterobactin has the id 1.22.2. In this ID, “1” means the 1st large cluster. “22” means the 22nd group within the 1st large cluster. “2” means the 2nd record in the 1.22 cluster.
 
 "Siderophore name" has been described in [Fast Search](https://github.com/RuolinHe/SIDERITE/wiki/Tutorial#fast-search).
