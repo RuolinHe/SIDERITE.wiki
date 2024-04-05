@@ -18,19 +18,16 @@ We will record contributor's name in these siderophores pages.
 ## Download
 **Notice: The first version of SIDERITE data can be downloaded as the supplementary material. The updated databased will can be downloaded directly in the database website, and download page is in progress.**
 
-The detailed information on 872 siderophore records and 649 unique siderophores can be downloaded from the supplementary material of [our original paper](https://www.biorxiv.org/content/10.1101/2023.08.31.555687v1.supplementary-material).
+The detailed information on 872 siderophore records and 649 unique siderophores can be downloaded from the [supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fimt2.192&file=imt2192-sup-0002-TableS.xlsx) of [our original paper](https://doi.org/10.1002/imt2.192).
 
 **Table S1**. 872 siderophore information records.
 
-**Table S2**. Detailed information on 649 siderophores with unique structures.
+**Table S3**. Detailed information on 649 siderophores with unique structures.
 
 There also are other useful information in the supplementary material, please read the supplementary text.
 
-**Notice**: The link will be updated after formal publication.
-![1710490590471](https://github.com/RuolinHe/SIDERITE/assets/76482251/c0024a94-c2d9-42d9-9d45-3e0b61d9f82f)
-
 ## Citation
-If you find SIDERITE useful, please [cite us](https://www.biorxiv.org/content/10.1101/2023.08.31.555687.abstract).
+If you find SIDERITE useful, please [cite us](https://doi.org/10.1002/imt2.192).
 
 ## License
 The data of SIDERITE is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
