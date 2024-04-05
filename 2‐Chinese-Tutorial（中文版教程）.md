@@ -82,7 +82,7 @@ SIDERITE提供[快速模糊搜索](http://siderite.bdainformatics.org/database)�
 
 铁载体ID(siderophore ID)是以"SID"开头的唯一ID，例如SID00001.
 
-铁载体分类(class)是铁载体聚类的类别。阅读[原始文献](https://www.biorxiv.org/content/10.1101/2023.08.31.555687.abstract)以获得对分类的准确定义。总体上来说，相似的铁载体会在同一类当中。
+铁载体分类(class)是铁载体聚类的类别。阅读[原始文献](https://doi.org/10.1002/imt2.192)以获得对分类的准确定义。总体上来说，相似的铁载体会在同一类当中。
 
 每一个铁载体会被分配一个x.y.z格式的唯一分类ID。这里z的意思是这个组中的第z个记录。例如，enterobactin的ID是1.22.2。在这个ID里，“1”代表第1大类，“22”代表第1大类中的第22个组。“2”代表它是1.22类中的第2个记录。
 
