@@ -1,6 +1,6 @@
 # Welcome to SIDERITE!
 ## What is SIDERITE
-[SIDERITE](http://siderite.bdainformatics.org/) (**SIDER**ophore **I**nforma**T**ion databas**E**) is a digitized integrated siderophore information database. The first version covers all **872** siderophore records with **649** unique structures as of **May 2023**.
+[SIDERITE](http://siderite.bdainformatics.org/) (**SIDER**ophore **I**nforma**T**ion databas**E**) is a digitized integrated siderophore information database. The latest version covers all **945** siderophore records with **707** unique structures as of **May 2024**.
 
 ## How to use
 We provide the [online interactive version](http://siderite.bdainformatics.org/). There are [tutorials](https://github.com/RuolinHe/SIDERITE/wiki/1%E2%80%90Tutorial) on the SIDERITE website.
@@ -16,7 +16,15 @@ If you find siderophores not reported in our database, please use this [template
 We will record contributor's name in these siderophores pages.
 
 ## Download
-**Notice: The first version of SIDERITE data can be downloaded as the supplementary material. The updated databased will can be downloaded directly in the database website, and download page is in progress.**
+### The latest version
+The latest version covers all 707 known siderophores from 945 records as of May 2024.
+
+It can be downloaded in zenodo: https://zenodo.org/doi/10.5281/zenodo.11441109
+
+### The first version
+It covers all 649 known siderophores from 872 records as of May 2023.
+
+The first version of SIDERITE data can be downloaded as the supplementary material.
 
 The detailed information on 872 siderophore records and 649 unique siderophores can be downloaded from the [supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fimt2.192&file=imt2192-sup-0002-TableS.xlsx) of [our original paper](https://doi.org/10.1002/imt2.192).
 
