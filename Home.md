@@ -19,7 +19,7 @@ We will record contributor's name in these siderophores pages.
 ### The latest version
 The latest version covers all 918 known siderophores from 1636 records as of Jan 2025.
 
-It can be downloaded in zenodo: https://zenodo.org/doi/10.5281/zenodo.11441109 (The lastest version has not been uploaded. It will be released with our preprint soon.)
+It can be downloaded in zenodo: [https://doi.org/10.5281/zenodo.15335466](https://doi.org/10.5281/zenodo.15335466)
 
 ### The first version
 It covers all 649 known siderophores from 872 records as of May 2023.
