@@ -1,6 +1,6 @@
 # Welcome to SIDERITE!
 ## What is SIDERITE
-[SIDERITE](http://siderite.bdainformatics.org/) (**SIDER**ophore **I**nforma**T**ion databas**E**) is a digitized integrated siderophore information database. The latest version covers all **1635** siderophore records with **918** unique structures as of **Jan 2025**.
+[SIDERITE](http://siderite.bdainformatics.org/) (**SIDER**ophore **I**nforma**T**ion databas**E**) is a digitized integrated siderophore information database. The latest version covers all **1779** siderophore records with **1018** unique structures as of **Dec 2025**.
 
 ## How to use
 We provide the [online interactive version](http://siderite.bdainformatics.org/). There are [tutorials](https://github.com/RuolinHe/SIDERITE/wiki/1%E2%80%90Tutorial) on the SIDERITE website.
@@ -17,9 +17,9 @@ We will record contributor's name in these siderophores pages.
 
 ## Download
 ### The latest version
-The latest version covers all 918 known siderophores from 1636 records as of Jan 2025.
+The latest version covers all 1018 known siderophores from 1779 records as of Dec 2025.
 
-It can be downloaded in zenodo: [https://doi.org/10.5281/zenodo.15335466](https://doi.org/10.5281/zenodo.15335466)
+It can be downloaded in zenodo: [https://zenodo.org/records/18327880](https://zenodo.org/records/18327880)
 
 ### The first version
 It covers all 649 known siderophores from 872 records as of May 2023.
