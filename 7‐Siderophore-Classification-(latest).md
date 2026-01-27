@@ -1,5 +1,5 @@
 # Cluster (2025-12-31)
-![Siderophore_index_latest20251231-copy](https://github.com/user-attachments/assets/4df13e64-1e38-4855-a0d7-1c8b9554a02e)
+![Siderophore_index_latest20251231-copy](https://github.com/user-attachments/assets/d7965137-9614-4dce-a029-656f12a6b132)
 
 For clarity, in this figure, the clusters containing only one member are shown in black.
 ## Features of 4 large clusters
