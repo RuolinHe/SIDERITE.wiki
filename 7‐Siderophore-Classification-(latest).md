@@ -13,4 +13,6 @@ From the perspective of functional groups, most siderophores in the cluster 2 co
 
 Cluster 3 (228, 22.30%) is all NIS siderophores. Like cluster 1, most of them contain hydroxamate (94.7%, 216/228), and many also contain alpha-hydroxycarboxylate (18.4%, 42/228). The sources of alpha-hydroxycarboxylate are mostly citrate.
 
-Cluster 4 (89, 8.7%) is NRPS siderophores with chromophores such as pyoverdines (88.76%, 79/89). Other small clusters all are located on the edge of four large clusters.
+Cluster 4 (89, 8.7%) is NRPS siderophores with chromophores such as pyoverdines (88.76%, 79/89).
+
+Other small clusters all are located on the edge of four large clusters.
