@@ -1,7 +1,7 @@
 The content of this page is the supplementary materials of our paper. If you find it useful, please cite it.
 
-# Single siderophore property (2025-1-31)
-![Siderophore_property_latest20250131](https://github.com/user-attachments/assets/596c5af5-3969-4d3d-9c9f-1ced15b8287f)
+# Single siderophore property (2025-12-31)
+<img width="2435" height="3286" alt="FigS1" src="https://github.com/user-attachments/assets/fe444363-5712-4fd0-bb4f-98d8065a42bd" />
 
 A. Distribution of the siderophore producers by their kingdoms.
 
